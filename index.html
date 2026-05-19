@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Ikram Kadival - Tech Student at IANT Palanpur, specializing in IT infrastructure, Networking, and Cloud Computing.">
+    <title>Ikram Kadival | Tech Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome removed to avoid 404/403 console errors -->
+</head>
+<body>
+    <!-- Ambient Background Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Particle Network Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">IK<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills & Expertise</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="https://github.com/ikram-kadival" target="_blank">GitHub</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm <span class="highlight">Ikram Kadival</span></h1>
+            <h2 class="hero-subtitle">
+                <span class="typewriter"></span><span class="cursor">|</span>
+            </h2>
+            <p class="hero-desc">Passionate about Cybersecurity, Networking, and Cloud Architecture.</p>
+            <div class="hero-cta">
+                <a href="#skills" class="btn btn-primary">Explore My Skills</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-bg-glow"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2 class="section-title">About <span class="highlight">Me</span></h2>
+            <div class="about-card glass">
+                <div class="about-text">
+                    <p>Hello! I am <strong>Ikram Kadival</strong>, a 23-year-old technology enthusiast currently pursuing my studies at <strong>IANT Palanpur</strong>.</p>
+                    <p>Over the past year at IANT, I've immersed myself in a comprehensive curriculum covering IT infrastructure, network engineering, cybersecurity, and cloud computing. My hands-on practical approach has equipped me with the skills necessary to troubleshoot, design, and manage modern digital environments.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>23</h3>
+                        <p>Years Old</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>1 Year</h3>
+                        <p>Intensive Training at IANT</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>20+</h3>
+                        <p>AWS Services Mastered</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <h2 class="section-title">My <span class="highlight">Expertise</span></h2>
+            <div class="skills-grid">
+                <!-- CompTIA A+ -->
+                <div class="skill-card glass hidden">
+                    <div class="skill-icon">🖥️</div>
+                    <h3>CompTIA A+</h3>
+                    <ul class="skill-list">
+                        <li><strong>Hardware Components:</strong> Assembly & Maintenance</li>
+                        <li><strong>OS Installation:</strong> Setup & Configuration</li>
+                        <li><strong>System Troubleshooting:</strong> Diagnosing hardware/software issues</li>
+                        <li><strong>Practical Problem Solving:</strong> Hands-on technical support</li>
+                    </ul>
+                </div>
+
+                <!-- CompTIA N+ -->
+                <div class="skill-card glass hidden">
+                    <div class="skill-icon">🌐</div>
+                    <h3>CompTIA N+</h3>
+                    <ul class="skill-list">
+                        <li><strong>Network Devices & Types:</strong> Setup and management</li>
+                        <li><strong>OSI Model:</strong> Deep-dive into network layers</li>
+                        <li><strong>Addressing:</strong> IPv4 & IPv6 architectures</li>
+                        <li><strong>Transmission & Media:</strong> Modes and cable types</li>
+                    </ul>
+                </div>
+
+                <!-- CCNA -->
+                <div class="skill-card glass hidden">
+                    <div class="skill-icon">🔗</div>
+                    <h3>Cisco CCNA</h3>
+                    <ul class="skill-list">
+                        <li><strong>Router Fundamentals:</strong> Core configuration</li>
+                        <li><strong>Routing Protocols:</strong> Static, Default, RIP, OSPF, EIGRP</li>
+                        <li><strong>NAT & ACLs:</strong> Static, Dynamic, PAT, Standard/Extended</li>
+                        <li><strong>Switching:</strong> VLANs, Inter-VLAN routing</li>
+                        <li><strong>Practical IPv6:</strong> Implementation & testing</li>
+                    </ul>
+                </div>
+
+                <!-- AWS -->
+                <div class="skill-card glass hidden">
+                    <div class="skill-icon">☁️</div>
+                    <h3>Amazon Web Services</h3>
+                    <ul class="skill-list">
+                        <li><strong>Extensive Knowledge:</strong> Studied 20+ AWS services</li>
+                        <li><strong>Cloud Infrastructure:</strong> Deployment & scaling</li>
+                        <li><strong>Practical Projects:</strong> Real-world implementations</li>
+                        <li><strong>Security & IAM:</strong> Best practices</li>
+                    </ul>
+                </div>
+
+                <!-- Cyber Security & MS Office -->
+                <div class="skill-card glass hidden">
+                    <div class="skill-icon">🛡️</div>
+                    <h3>Cyber Security & Office</h3>
+                    <ul class="skill-list">
+                        <li><strong>Cyber Security:</strong> Threat analysis & mitigation</li>
+                        <li><strong>Network Defense:</strong> Implementing secure protocols</li>
+                        <li><strong>MS Office 365:</strong> Enterprise administration</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title">Let's <span class="highlight">Connect</span></h2>
+            <div class="contact-wrapper">
+                <div class="contact-card glass hidden">
+                    <h3>Hire Me</h3>
+                    <p>I am actively seeking full-time opportunities in <strong>Network Engineering</strong>, <strong>Cloud Architecture</strong>, and <strong>Cybersecurity</strong>. With a solid foundation from IANT and practical hands-on experience, I am ready to add value to your team.</p>
+                    <div class="contact-info mt-4">
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <a href="mailto:ikramkadival87@gmail.com">ikramkadival87@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">🐙</span>
+                            <a href="https://github.com/ikram-kadival" target="_blank">GitHub Profile</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-card glass hidden">
+                    <h3>Send a Message</h3>
+                    <form action="mailto:ikramkadival87@gmail.com" method="GET" enctype="text/plain" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" name="subject" placeholder="Subject (e.g. Job Opportunity)" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="body" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary mt-4">Open Mail Client to Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Ikram Kadival. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
